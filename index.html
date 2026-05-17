@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KinoToy Fest 2026</title>
+  <meta name="description" content="KinoToy Fest 2026 - Choose your language / Escolha seu idioma.">
+  <style>
+:root {
+  --navy: #171847;
+  --gold: #b9975b;
+  --bg: #f5f4f0;
+  --white: #ffffff;
+  --text: #111111;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.hero {
+  background: white;
+  padding: 20px;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 1500px;
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+}
+
+.container {
+  width: min(1120px, calc(100% - 32px));
+  margin: auto;
+}
+
+section {
+  padding: 48px 0;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 5vw, 4.5rem);
+  line-height: 1.05;
+  margin: 0 0 20px;
+  color: var(--navy);
+}
+
+h2 {
+  color: var(--navy);
+  margin: 0 0 18px;
+  font-size: 2rem;
+}
+
+h3 {
+  margin-top: 0;
+  color: var(--navy);
+}
+
+p {
+  font-size: 1.05rem;
+}
+
+.center {
+  text-align: center;
+}
+
+.lead {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 1.15rem;
+}
+
+.divider {
+  width: 100px;
+  height: 4px;
+  background: var(--gold);
+  margin: 20px auto 30px;
+  border-radius: 999px;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--navy);
+  color: white;
+}
+
+.btn-secondary {
+  background: white;
+  color: var(--navy);
+  border: 2px solid var(--navy);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.08);
+  border-top: 5px solid var(--gold);
+}
+
+.highlight {
+  background: var(--navy);
+  color: white;
+}
+
+.highlight h2 {
+  color: white;
+}
+
+.highlight strong {
+  color: #ffe3a3;
+}
+
+.intro-box {
+  background: white;
+  border: 3px solid var(--gold);
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 30px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+footer {
+  background: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer a {
+  color: var(--navy);
+  font-weight: bold;
+}
+
+@media(max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 10px;
+  }
+}
+
+.landing {
+  min-height: 100vh;
+}
+
+.language-card {
+  background: white;
+  border: 3px solid var(--gold);
+  border-radius: 24px;
+  padding: 34px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.08);
+}
+
+.language-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-top: 34px;
+}
+
+.language-buttons .btn {
+  min-width: 190px;
+  font-size: 1.1rem;
+}
+</style>
+</head>
+
+<body class="landing">
+  <header class="hero">
+    <img src="banner.jpg" alt="KinoToy Fest banner">
+  </header>
+
+  <main>
+    <section class="container center">
+      <div class="language-card">
+        <h1>KinoToy Fest 2026</h1>
+        <div class="divider"></div>
+
+        <p class="lead">
+          Escolha seu idioma para acessar a página oficial do festival.<br>
+          Choose your language to access the official festival page.
+        </p>
+
+        <div class="language-buttons">
+          <a class="btn btn-primary" href="pt.html">Português</a>
+          <a class="btn btn-secondary" href="en.html">English</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
